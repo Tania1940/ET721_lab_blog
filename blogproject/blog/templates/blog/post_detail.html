@@ -1,0 +1,16 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}{{ post.title }}{% endblock %}
+
+{% block content %}
+    <h2>{{ post.title }}</h2>
+    <p><small>Created on: {{ post.created_at|date:"F d, Y H:i" }}</small></p>
+    <p><small>Last updated: {{ post.updated_at|date:"F d, Y H:i" }}</small></p>
+    <hr>
+    <div class="post-content">
+        {{ post.content|linebreaks }}
+    </div>
+    <hr>
+    <a href="{% url 'post_edit' post.id %}">Edit Post</a> | 
+    <a href="{% url 'post_list' %}">Back to Home</a>
+{% endblock %}
