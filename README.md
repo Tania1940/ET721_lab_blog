@@ -2,6 +2,8 @@
 
 A simple blog application built with Django that allows users to create, view, and edit blog posts.
 
+Website for this project: https://taniaakthar.pythonanywhere.com/
+
 ## Features
 
 - View all blog posts
